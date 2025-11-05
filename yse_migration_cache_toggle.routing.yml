@@ -1,0 +1,7 @@
+yse_migration_cache_toggle.migration_cache_settings:
+  path: '/admin/config/system/yse-migration-cache-toggle'
+  defaults:
+    _form: '\Drupal\yse_migration_cache_toggle\Form\MigrationCacheSettingsForm'
+    _title: 'YSE Migration Cache Settings'
+  requirements:
+    _permission: 'administer site configuration'

@@ -1,0 +1,8 @@
+name: 'YSE Migration Cache Toggle'
+type: module
+description: 'Toggle cache for faster migrations by disabling expensive caches during import operations.'
+core_version_requirement: '^10 || ^11'
+package: 'Yale School of the Environment'
+dependencies:
+  - migrate_plus:migrate_plus
+author: 'Yale School of the Environment'

@@ -1,0 +1,8 @@
+services:
+  yse_migration_cache_toggle.migration_cache_control_subscriber:
+    class: Drupal\yse_migration_cache_toggle\EventSubscriber\MigrationCacheControlSubscriber
+    arguments:
+      - '@config.factory'
+      - '@cache.factory'
+    tags:
+      - { name: event_subscriber }

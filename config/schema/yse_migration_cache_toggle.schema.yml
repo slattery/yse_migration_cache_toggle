@@ -1,0 +1,8 @@
+yse_migration_cache_toggle.settings:
+  type: config_object
+  label: 'YSE Migration Cache Toggle settings'
+  mapping:
+    disable_migration_caches:
+      type: boolean
+      label: 'Disable caches during migrations'
+      default: true

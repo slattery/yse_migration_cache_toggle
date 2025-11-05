@@ -1,0 +1,41 @@
+<?php
+
+/**
+ * @file
+ * YSE Migration Cache Toggle module - Cache optimization for migrations.
+ *
+ * This module provides a configurable system for disabling expensive caches
+ * during migration operations. By temporarily replacing cache backends with
+ * null caches and suspending cache tag invalidation during migration import,
+ * this module dramatically improves performance for large data imports.
+ */
+
+use Drupal\Core\Routing\RouteMatchInterface;
+
+/**
+ * Implements hook_help().
+ */
+function yse_migration_cache_toggle_help($route_name, RouteMatchInterface $route_match) {
+  switch ($route_name) {
+    case 'help.page.yse_migration_cache_toggle':
+      return t(
+        '<p>The YSE Migration Cache Toggle module temporarily disables ' .
+        'expensive caches during migration operations to improve performance.</p>' .
+        '<p>When a migration is running, the following caches are disabled:</p>' .
+        '<ul>' .
+        '<li>Entity cache</li>' .
+        '<li>Render cache</li>' .
+        '<li>Page cache</li>' .
+        '<li>Dynamic page cache</li>' .
+        '<li>Cache tag invalidation</li>' .
+        '</ul>' .
+        '<p>After the migration completes, caches are automatically re-enabled ' .
+        'and flushed to ensure data consistency.</p>' .
+        '<p>To configure this feature, navigate to ' .
+        '<strong>Administration > Configuration > System > Migration Cache Settings</strong>.</p>' .
+        '<p>This module is especially useful for large data imports in development ' .
+        'and staging environments where cache invalidation overhead can ' .
+        'significantly slow down migrations.</p>'
+      );
+  }
+}

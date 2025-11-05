@@ -1,0 +1,7 @@
+{
+  "name": "yale/yse_migration_cache_toggle",
+  "description": "Toggle cache for faster migrations by disabling expensive caches during import operations.",
+  "type": "drupal-module",
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}

@@ -1,0 +1,5 @@
+yse_migration_cache_toggle.settings:
+  title: 'Migration Cache Settings'
+  description: 'Configure cache behavior during migration operations for improved performance.'
+  route_name: yse_migration_cache_toggle.migration_cache_settings
+  parent: system.admin_config_system
